@@ -2,7 +2,7 @@
   
 # Hi there, I'm Rafi Ramadhan Athallah
 
-### Fullstack Engineer & Former Lead IT | Go, NestJS, React, Next.js, Flutter | Gaming Ecosystems, Enterprise Systems & Financial Platforms
+### Fullstack Engineer & Tech Lead | Go, NestJS, React, Next.js, Flutter | 20M+ User Gaming Platforms, Enterprise Finance & AI-Augmented Engineering
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rafiramadhan)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://rafiramadhanathallah.vercel.app/)
@@ -14,13 +14,13 @@
 
 ## About Me
 
-Fullstack Engineer with **5+ years of experience** delivering high-impact enterprise systems, large-scale gaming platforms, and IT leadership. Currently driving platform modernization at **PT. Megaxus Infotech** — transforming legacy systems serving **20M+ player accounts** into reliable, cost-efficient Go, React, and Next.js platforms that cut operational overhead, protect promo budgets, and accelerate marketing time-to-market.
+Fullstack Engineer and former Lead IT with **5+ years of experience** architecting mission-critical platforms across **high-scale consumer gaming (20M+ accounts, 30M+ transactions)**, **regulated banking & corporate finance**, **national telco IoT**, and **tier-1 retail/FMCG brands**. Currently spearheading ecosystem modernization at **PT. Megaxus Infotech** — shipping **8 production applications across 13+ repositories in ~4 months** with zero-downtime cutovers, closing commercial revenue leakage across **2M+ partner vouchers**, and pioneering a machine-enforced, spec-driven AI engineering workflow.
 
-- Fullstack Developer at **PT. Megaxus Infotech** (since Aug 2026) — leading ecosystem modernization across gaming rewards, player identity, Game Master operations, and multi-game portals
-- Former **Lead IT** at **PT. Victoria Investama, Tbk** (Jan 2025 – Aug 2026) — owned IT strategy, team performance, budgeting, infrastructure, and enterprise financial platforms
-- Freelancing at **Noohtify** — delivering logistics automation, e-Meterai platforms, customer loyalty apps, and brand websites
-- Bachelor of Computer Science from **Universitas Budi Luhur** (GPA: 3.49)
-- Based in **Jakarta, Indonesia**
+- **Scale & Reliability**: Safeguarded **20M+ user identities**, **30M+ historical reward transactions**, and **2M+ commercial/partner vouchers** with **0-downtime** production cutovers and **100%** verified post-cutover reward delivery
+- **Current**: Fullstack Developer at **PT. Megaxus Infotech** (since Aug 2026) — rewards monetization, player identity, Game Master operations, and multi-game portals
+- **Leadership**: Former **Lead IT** at **PT. Victoria Investama, Tbk** (Jan 2025 – Aug 2026) — owned IT roadmap, team KPIs, budgeting, vendor governance, infrastructure, and enterprise financial platforms
+- **Consulting**: Freelance Software Engineer at **Noohtify** — delivering e-Meterai & logistics platforms, loyalty apps (Sushiro), and brand/CMS ecosystems (Wings Food Aquviva)
+- Bachelor of Computer Science from **Universitas Budi Luhur** (GPA: 3.49) · Based in **Jakarta, Indonesia**
 
 ---
 
@@ -133,7 +133,47 @@ Fullstack Engineer with **5+ years of experience** delivering high-impact enterp
 ![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white)
 ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 
+### AI-Augmented Engineering
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![Kilo Code](https://img.shields.io/badge/Kilo_Code-18181B?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
 </div>
+
+---
+
+## How I Use AI in Software Engineering
+
+I treat AI not as an autocomplete or "vibe-coding" shortcut, but as a **governed engineering multiplier** bound by explicit architectural contracts, human decision gates, and deterministic safety hooks. This setup enabled me to design, test, and ship **8 production applications across 13+ repositories in ~4 months** while modernizing legacy systems serving **20M+ accounts** with zero business-logic regressions.
+
+### 1. Multi-Agent Toolchain
+- **Primary Harnesses**: **Claude Code**, **Google Antigravity**, **OpenAI Codex**, and **Kilo Code** — routing tasks across specialized models for multi-repo architecture discovery, full-stack contract execution, adversarial security auditing, and rapid UI/test iteration.
+
+### 2. Single Source of Truth (SSOT) Context Architecture
+- **Zero Context Drift**: A dedicated architecture repository (`CLAUDE.md`, `AGENTS.md`, **21 ADRs**, and **220+ logged business/technical decisions**) cross-linked into every microservice/frontend repo so agents never guess stack conventions or duplicate rules.
+- **Strict Evidence Policy**: Every non-trivial technical claim in specs and audits must carry a `VERIFIED`, `DECIDED`, `PROPOSED`, `ASSUMED`, or `UNKNOWN` classification backed by exact source lines or reproducible local queries — eliminating LLM hallucination in legacy migrations.
+
+### 3. Two-Phase Spec-Driven Workflow (`/gather` → Human Gate → `/execute`)
+```text
+/gather <feature> (Read-Only Discovery) ──► Feature Contract (BR + Defects + Proposals)
+                                                       │
+                                            [ HUMAN APPROVAL GATE ]
+                                                       │
+/execute <feature> (Full-Stack + E2E)   ◄── Machine Spec-Gate Verification
+```
+- **Phase 1 — Read-Only Discovery (`/gather`)**: Agents audit legacy code and schemas in strict read-only mode, separating true business rules from legacy bugs and outputting improvement proposals as `PROPOSED`.
+- **Mandatory Human Gate**: I review and explicitly decide (`APPROVED` / `REJECTED` / `DEFERRED`) every behavior change — ensuring **legacy bugs are never blindly ported as features, and business logic never changes silently**.
+- **Phase 2 — Full-Stack Execution (`/execute`, `/review`, `/test`)**: Delivers backend, frontend, and automated tests (`go test -race`, Vitest, Playwright E2E) in a single contract run with an append-only execution log.
+
+### 4. Machine-Enforced Safety Guardrails (`PreToolUse` Hooks)
+- **Deterministic Enforcement Over Prompt Wishes**: Models under pressure can rationalize past instructions, not non-zero exit codes. Custom PowerShell `PreToolUse` hooks (backed by **85+ automated assertions**) intercept every file write and shell command to enforce:
+  - **Immutable Legacy Code & Databases**: Hard-blocks writes to legacy codebases and remote staging/production databases.
+  - **Spec-Gate & Secret Hygiene**: Refuses code execution on unapproved specs, blocks secret leakage into configs, prevents destructive shell commands, and gates `git commit`/`push`.
+
+### 5. Vetted Domain Skills & Adversarial Sub-Agents
+- **Scoped Skill Routing**: Task-specific skill matrix (`golang-security`, `sharp-edges`, `supabase-postgres-best-practices`, `react-best-practices`, `composition-patterns`, `playwright-best-practices`, `container-hardening`) vetted through a security quarantine (`approved-skills.json`) so unrelated context never bloats tokens.
+- **Adversarial Verification**: Dedicated reviewer agents (`architecture-security-reviewer`, `frontend-qa-reviewer`, and a `researcher → skeptic → verifier` CVE audit pipeline) challenge diffs before release.
 
 ---
 
@@ -141,12 +181,12 @@ Fullstack Engineer with **5+ years of experience** delivering high-impact enterp
 
 ### PT. Megaxus Infotech | Fullstack Developer
 **August 2026 – Present** | Indonesia
-- **Zero-Downtime Platform Modernization**: Eliminated legacy performance bottlenecks and preserved uninterrupted player service by migrating core PHP/Laravel platforms to a containerized Go & PostgreSQL architecture with a zero-data-loss production cutover
-- **Support Ticket & Operational Cost Reduction**: Cut player reward-delivery complaints and manual CS reconciliation work by introducing guaranteed asynchronous reward delivery and reversible voucher anomaly resolution
-- **Faster Game Master Operations & Compliance**: Accelerated player dispute resolution, account recovery, and event fulfillment — while eliminating security exposure from legacy tools and manual DB edits — by delivering a centralized, fully audited Game Master & live server-monitoring suite
-- **Safe Historical Data Transition at Scale**: Protected business continuity across **~20.9M member accounts** and **~30M historical reward records** through a standalone Go Migration Middleware with live cross-database reconciliation prior to cutover
-- **Infrastructure Savings & Fraud Prevention**: Retired legacy member servers and protected promotional budgets from bot farms and credential stuffing by launching a centralized Member Self-Service Portal with cross-platform mobile game linking and multi-layer anti-abuse controls
-- **Marketing & Editorial Time-to-Market**: Enabled marketing and content teams to launch Gacha/top-up campaigns and syndicate news/events across multi-game portals independently without waiting on engineering releases, while standardizing CI/CD and observability across 13+ repositories to shorten release cycles and MTTR
+- **Closed Commercial Revenue Leakage (2M+ Vouchers) & Zero-Downtime Cutover**: Uncovered and eliminated silent legacy double-redemption leakage across **2M+ commercial & B2B partner vouchers** while migrating PHP/MySQL platforms to Go & PostgreSQL — achieving **0 downtime** and **100% verified post-cutover reward delivery completion**
+- **Unlocked Multi-Game Monetization Expansion**: Re-architected a platform previously hard-locked to a single title since 2019 into a centralized multi-game rewards & campaign engine, enabling cross-promotion across PC and mobile titles without building per-game silos
+- **Data Privacy Compliance & Breach Risk Mitigation (20M+ Identities)**: Decommissioned end-of-life PHP services and replaced vulnerable internal scripts & manual SQL edits with a zero-trust, fully audited **Game Master Operations & Live Server Monitor** — slashing player dispute/account-recovery turnaround while protecting 20M+ user records
+- **De-Risked 20M+ Accounts & 30M+ Transactions**: Safeguarded historical player assets during modernization by building a standalone Go Migration Middleware with live cross-database reconciliation and business sign-off gates without halting daily operations
+- **Infrastructure Cost Savings & Promo Fraud Prevention**: Retired legacy member servers into a centralized **Member Self-Service Portal** (`member.megaxus.com`) with PC-to-mobile (**AyoDance Mobile / Duniapp**) ecosystem linking and multi-layer anti-bot defenses that protect promotional budgets from bot farms
+- **Campaign Agility, Esports Sponsorship Value & High-Velocity AI Delivery**: Shipped **8 production applications across 13+ repositories in ~4 months** (including self-service Lottie Gacha/Milestone monetization, outage-resilient Next.js + Strapi portals, **AyoDance Pro League** esports hub, and high-concurrency game-launcher feeds) via a 2-phase spec-driven AI orchestration framework, 21 ADRs, CI/CD, and automated CVE auditing
 
 `Go · Fiber · PostgreSQL · MySQL · Redis · Asynq · React 19 · Vite · TypeScript · Tailwind CSS v4 · Next.js 16 · Strapi 5 · Lottie · GSAP · MinIO/S3 · Playwright · Vitest · Docker · GitLab CI/CD · Portainer · Grafana Loki`
 
@@ -203,12 +243,12 @@ Fullstack Engineer with **5+ years of experience** delivering high-impact enterp
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| **Megaxus Core Rewards, Admin & Gacha** | Unified rewards & gamification platform enabling self-service marketing campaigns while eliminating reward-delivery failures and manual CS overhead | Go, Fiber, PostgreSQL, Redis, Asynq, React 19, Tailwind CSS v4, Lottie, Docker |
-| **AyoDance GM Operations & Server Monitor** | Centralized Game Master platform accelerating player support, account recovery, and bulk reward fulfillment with full audit compliance and live server-outage monitoring | Go, Fiber, PostgreSQL, MySQL, Redis, Asynq, React 19, TypeScript |
-| **Megaxus Member Self-Service Portal** | Unified identity portal serving 20M+ accounts (`member.megaxus.com`), retiring legacy PHP infrastructure and blocking bot/promo abuse | React 19, TypeScript, Go, Fiber, PostgreSQL, Redis, reCAPTCHA, Docker |
-| **Megaxus Migration Middleware** | Zero-downtime data migration & reconciliation platform safeguarding 20M+ member accounts and 30M+ reward records during legacy cutover | Go, Fiber, PostgreSQL, MySQL, Redis, Asynq, React 19, Docker |
-| **Megaxus & AyoDance Web Portals + Pro League** | High-speed multi-game & esports portals enabling instant, developer-free publishing, cross-portal syndication, and outage-resilient uptime | Next.js 16, TypeScript, Strapi 5, GSAP, PostgreSQL, Redis, MinIO/S3 |
-| **Megaxus Public Voucher Redemption Web** | High-reliability public redemption portal (`rewards.megaxus.com`) preventing promo-event delivery drops and automated voucher abuse | React 19, TypeScript, Go, Fiber, PostgreSQL, Redis, Asynq, Nginx |
+| **Megaxus Core Rewards, Admin & Gacha** | Expanded single-game rewards into a multi-title monetization engine; achieved 100% post-cutover delivery completion and enabled self-service marketing campaigns | Go, Fiber, PostgreSQL, Redis, Asynq, React 19, Tailwind CSS v4, Lottie, Docker |
+| **AyoDance GM Operations & Server Monitor** | Zero-trust Game Master platform slashing CS/GM dispute & account-recovery turnaround, retiring risky manual DB edits, and monitoring live server outages | Go, Fiber, PostgreSQL, MySQL, Redis, Asynq, React 19, TypeScript |
+| **Megaxus Member Self-Service Portal** | Unified identity portal for 20M+ accounts (`member.megaxus.com`), retiring legacy PHP servers, linking PC-to-mobile accounts, and blocking promo bot fraud | React 19, TypeScript, Go, Fiber, PostgreSQL, Redis, reCAPTCHA, Docker |
+| **Megaxus Migration Middleware** | Zero-downtime migration & live reconciliation platform safeguarding 20M+ accounts and 30M+ historical reward records with business approval gates | Go, Fiber, PostgreSQL, MySQL, Redis, Asynq, React 19, Docker |
+| **Megaxus & AyoDance Web Portals + Pro League** | Multi-game & esports portals protecting live sponsor visibility, game-launcher patch-day uptime, and developer-free cross-portal publishing | Next.js 16, TypeScript, Strapi 5, GSAP, PostgreSQL, Redis, MinIO/S3 |
+| **Megaxus Public Voucher Redemption Web** | Atomic redemption portal (`rewards.megaxus.com`) closing double-redemption revenue leakage across 2M+ commercial & B2B partner vouchers | React 19, TypeScript, Go, Fiber, PostgreSQL, Redis, Asynq, Nginx |
 | **Sushiro Loyalty App** | Web-first Flutter customer loyalty platform for Sushiro Indonesia with QR point earning, tiered rewards, point transfer, and HMAC-signed API security | Flutter, Dart, Riverpod, Go, REST API, HMAC-SHA256 |
 | **API SSN – e-Meterai Microservices** | Enterprise e-Meterai stamping platform integrating Materai.ID with Go/Fiber transaction service, KrakenD API gateway, and two-stage HMAC+JWT auth | Go, Fiber, KrakenD, Laravel, PostgreSQL, Redis, Docker |
 | **SSN Middleware** | Logistics reconciliation system bridging Locus and SAP to resolve quantity discrepancies with RBAC and audit logging | Laravel 13, PHP 8.4, PostgreSQL, Tailwind CSS v4 |
