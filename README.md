@@ -2,7 +2,7 @@
   
 # Hi there, I'm Rafi Ramadhan Athallah
 
-### Lead IT & Fullstack Engineer | Go, NestJS, React, Flutter | Enterprise Systems, IT Leadership & Financial Platforms
+### Fullstack Engineer & Former Lead IT | Go, NestJS, React, Next.js, Flutter | Gaming Ecosystems, Enterprise Systems & Financial Platforms
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rafiramadhan)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://rafiramadhanathallah.vercel.app/)
@@ -14,11 +14,11 @@
 
 ## About Me
 
-Lead IT and Fullstack Engineer with **5+ years of experience** building enterprise systems and leading IT operations. Currently heading IT at **PT. Victoria Investama** — managing team performance, IT roadmap, budgeting, vendor relations, infrastructure, and end-to-end project delivery — while remaining hands-on across Go and NestJS backend architecture, cross-platform mobile development with Flutter, and enterprise platform engineering.
+Fullstack Engineer with **5+ years of experience** delivering high-impact enterprise systems, large-scale gaming platforms, and IT leadership. Currently driving platform modernization at **PT. Megaxus Infotech** — transforming legacy systems serving **20M+ player accounts** into reliable, cost-efficient Go, React, and Next.js platforms that cut operational overhead, protect promo budgets, and accelerate marketing time-to-market.
 
-- Leading IT at **PT. Victoria Investama, Tbk** as **Lead IT** (since Jan 2026)
-- Hands-on across enterprise accounting systems, banking platforms, procurement systems, and IoT dashboards
-- Freelancing at **Noohtify** — logistics middleware, brand websites, and CMS solutions
+- Fullstack Developer at **PT. Megaxus Infotech** (since Aug 2026) — leading ecosystem modernization across gaming rewards, player identity, Game Master operations, and multi-game portals
+- Former **Lead IT** at **PT. Victoria Investama, Tbk** (Jan 2025 – Aug 2026) — owned IT strategy, team performance, budgeting, infrastructure, and enterprise financial platforms
+- Freelancing at **Noohtify** — delivering logistics automation, e-Meterai platforms, customer loyalty apps, and brand websites
 - Bachelor of Computer Science from **Universitas Budi Luhur** (GPA: 3.49)
 - Based in **Jakarta, Indonesia**
 
@@ -46,11 +46,13 @@ Lead IT and Fullstack Engineer with **5+ years of experience** building enterpri
 ![TypeORM](https://img.shields.io/badge/TypeORM-E83524?style=for-the-badge&logo=typeorm&logoColor=white)
 ![GORM](https://img.shields.io/badge/GORM-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
-### Backend Frameworks
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+### Backend Frameworks & Gateways
+![Fiber](https://img.shields.io/badge/Go_Fiber-00ACD7?style=for-the-badge&logo=go&logoColor=white)
 ![Gin](https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Strapi](https://img.shields.io/badge/Strapi-2F2E8B?style=for-the-badge&logo=strapi&logoColor=white)
+![Strapi](https://img.shields.io/badge/Strapi_5-2F2E8B?style=for-the-badge&logo=strapi&logoColor=white)
+![KrakenD](https://img.shields.io/badge/KrakenD-1A1A1A?style=for-the-badge&logo=krakend&logoColor=white)
 ![Passport.js](https://img.shields.io/badge/Passport.js-34E27A?style=for-the-badge&logo=passport&logoColor=white)
 
 ### Frontend & Mobile
@@ -93,14 +95,18 @@ Lead IT and Fullstack Engineer with **5+ years of experience** building enterpri
 
 ### Tools & Infrastructure
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Portainer](https://img.shields.io/badge/Portainer-13BEF9?style=for-the-badge&logo=portainer&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![AWS S3](https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white)
 ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Grafana Loki](https://img.shields.io/badge/Grafana_Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
 ![Elastic APM](https://img.shields.io/badge/Elastic_APM-005571?style=for-the-badge&logo=elastic&logoColor=white)
+![Asynq](https://img.shields.io/badge/Asynq-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![BullMQ](https://img.shields.io/badge/BullMQ-E44C30?style=for-the-badge&logo=redis&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![NATS](https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white)
@@ -121,6 +127,7 @@ Lead IT and Fullstack Engineer with **5+ years of experience** building enterpri
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logo=recharts&logoColor=white)
 ![ApexCharts](https://img.shields.io/badge/ApexCharts-FF6C37?style=for-the-badge&logo=apexcharts&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![Lottie](https://img.shields.io/badge/Lottie-00DDB3?style=for-the-badge&logo=lottiefiles&logoColor=black)
 ![Lenis](https://img.shields.io/badge/Lenis-000000?style=for-the-badge&logo=lenis&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 ![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white)
@@ -132,16 +139,28 @@ Lead IT and Fullstack Engineer with **5+ years of experience** building enterpri
 
 ## Work Experience
 
+### PT. Megaxus Infotech | Fullstack Developer
+**August 2026 – Present** | Indonesia
+- **Zero-Downtime Platform Modernization**: Eliminated legacy performance bottlenecks and preserved uninterrupted player service by migrating core PHP/Laravel platforms to a containerized Go & PostgreSQL architecture with a zero-data-loss production cutover
+- **Support Ticket & Operational Cost Reduction**: Cut player reward-delivery complaints and manual CS reconciliation work by introducing guaranteed asynchronous reward delivery and reversible voucher anomaly resolution
+- **Faster Game Master Operations & Compliance**: Accelerated player dispute resolution, account recovery, and event fulfillment — while eliminating security exposure from legacy tools and manual DB edits — by delivering a centralized, fully audited Game Master & live server-monitoring suite
+- **Safe Historical Data Transition at Scale**: Protected business continuity across **~20.9M member accounts** and **~30M historical reward records** through a standalone Go Migration Middleware with live cross-database reconciliation prior to cutover
+- **Infrastructure Savings & Fraud Prevention**: Retired legacy member servers and protected promotional budgets from bot farms and credential stuffing by launching a centralized Member Self-Service Portal with cross-platform mobile game linking and multi-layer anti-abuse controls
+- **Marketing & Editorial Time-to-Market**: Enabled marketing and content teams to launch Gacha/top-up campaigns and syndicate news/events across multi-game portals independently without waiting on engineering releases, while standardizing CI/CD and observability across 13+ repositories to shorten release cycles and MTTR
+
+`Go · Fiber · PostgreSQL · MySQL · Redis · Asynq · React 19 · Vite · TypeScript · Tailwind CSS v4 · Next.js 16 · Strapi 5 · Lottie · GSAP · MinIO/S3 · Playwright · Vitest · Docker · GitLab CI/CD · Portainer · Grafana Loki`
+
 ### Noohtify | Software Engineer (Freelance)
 **April 2026 – Present** | Remote, Indonesia
 - Designed and built **SSN Middleware** — a logistics reconciliation system integrating Locus and SAP with RBAC and full audit logging
-- Developed the **Aquviva** brand website for Wings Food's premium bottled water line — GSAP animations, Lenis smooth scroll, i18n, and Strapi CMS
-- Engineered the **Aquviva Strapi CMS** backend with AWS S3 media storage, role-based permissions, and auto-generated API documentation
+- Built **Sushiro Loyalty** customer app in Flutter (web-first, mobile-ready) for Sushiro Indonesia — QR point earning, tiered rewards, point transfer, HMAC-signed auth, and idempotent point transactions
+- Engineered **API SSN** — a microservices e-Meterai stamping platform integrating with Materai.ID using Go/Fiber, Laravel admin, KrakenD API gateway, and two-stage HMAC+JWT partner auth
+- Developed the **Aquviva** brand website and **Strapi 5 CMS** backend for Wings Food — GSAP animations, Lenis smooth scroll, i18n, and AWS S3 media storage
 
 ### PT. Victoria Investama, Tbk | Jakarta, Indonesia
-**January 2025 – Present**
+**January 2025 – August 2026**
 
-**Lead IT** *(January 2026 – Present)*
+**Lead IT** *(January 2026 – August 2026)*
 - Led the full IT team — task allocation, performance reviews, KPI tracking, career development, and onboarding — while serving as primary escalation point across software, infrastructure, and operations
 - Defined and owned the IT roadmap, aligning technology direction with business strategy; managed department budget, vendor evaluations, and procurement decisions across hardware, software, and services
 - Established IT policies covering development processes, security, and access control; oversaw server, network, and hardware infrastructure with disaster recovery and business continuity planning
@@ -184,6 +203,14 @@ Lead IT and Fullstack Engineer with **5+ years of experience** building enterpri
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
+| **Megaxus Core Rewards, Admin & Gacha** | Unified rewards & gamification platform enabling self-service marketing campaigns while eliminating reward-delivery failures and manual CS overhead | Go, Fiber, PostgreSQL, Redis, Asynq, React 19, Tailwind CSS v4, Lottie, Docker |
+| **AyoDance GM Operations & Server Monitor** | Centralized Game Master platform accelerating player support, account recovery, and bulk reward fulfillment with full audit compliance and live server-outage monitoring | Go, Fiber, PostgreSQL, MySQL, Redis, Asynq, React 19, TypeScript |
+| **Megaxus Member Self-Service Portal** | Unified identity portal serving 20M+ accounts (`member.megaxus.com`), retiring legacy PHP infrastructure and blocking bot/promo abuse | React 19, TypeScript, Go, Fiber, PostgreSQL, Redis, reCAPTCHA, Docker |
+| **Megaxus Migration Middleware** | Zero-downtime data migration & reconciliation platform safeguarding 20M+ member accounts and 30M+ reward records during legacy cutover | Go, Fiber, PostgreSQL, MySQL, Redis, Asynq, React 19, Docker |
+| **Megaxus & AyoDance Web Portals + Pro League** | High-speed multi-game & esports portals enabling instant, developer-free publishing, cross-portal syndication, and outage-resilient uptime | Next.js 16, TypeScript, Strapi 5, GSAP, PostgreSQL, Redis, MinIO/S3 |
+| **Megaxus Public Voucher Redemption Web** | High-reliability public redemption portal (`rewards.megaxus.com`) preventing promo-event delivery drops and automated voucher abuse | React 19, TypeScript, Go, Fiber, PostgreSQL, Redis, Asynq, Nginx |
+| **Sushiro Loyalty App** | Web-first Flutter customer loyalty platform for Sushiro Indonesia with QR point earning, tiered rewards, point transfer, and HMAC-signed API security | Flutter, Dart, Riverpod, Go, REST API, HMAC-SHA256 |
+| **API SSN – e-Meterai Microservices** | Enterprise e-Meterai stamping platform integrating Materai.ID with Go/Fiber transaction service, KrakenD API gateway, and two-stage HMAC+JWT auth | Go, Fiber, KrakenD, Laravel, PostgreSQL, Redis, Docker |
 | **SSN Middleware** | Logistics reconciliation system bridging Locus and SAP to resolve quantity discrepancies with RBAC and audit logging | Laravel 13, PHP 8.4, PostgreSQL, Tailwind CSS v4 |
 | **Aquviva – Brand Website & CMS** | Full-stack brand website for Wings Food's Aquviva with GSAP animations, i18n, and Strapi 5 CMS backend | Next.js 15, TypeScript, Tailwind CSS v4, Strapi 5, AWS S3 |
 | **e-Procurement Platform** | Full-cycle enterprise procurement platform (PR → RFQ → PO) with microservices, multi-level approvals, and vendor portal | Go, Gin, GORM, MySQL, Redis, React 19, Ant Design |
