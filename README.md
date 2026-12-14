@@ -242,8 +242,7 @@ I treat AI not as an autocomplete or "vibe-coding" shortcut, but as a **governed
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| **Megaxus Core Rewards, Admin & Gacha** | Expanded single-game rewards into a multi-title monetization engine; achieved 100% post-cutover delivery completion and enabled self-service marketing campaigns | Go, Fiber, PostgreSQL, Redis, Asynq, React 19, Tailwind CSS v4, Lottie, Docker |
-| **AyoDance GM Operations & Server Monitor** | Zero-trust Game Master platform slashing CS/GM dispute & account-recovery turnaround, retiring risky manual DB edits, and monitoring live server outages | Go, Fiber, PostgreSQL, MySQL, Redis, Asynq, React 19, TypeScript |
+| **Megaxus Core System (Rewards, Admin, Gacha & GM Operations)** | One audited platform replacing legacy rewards, admin, and Game Master tools: multi-title monetization engine, 100% post-cutover delivery, self-service marketing campaigns, and live server monitoring | Go, Fiber, PostgreSQL 17, MySQL, Redis, Asynq, React 19, Tailwind CSS v4, Lottie, Docker |
 | **Megaxus Member Self-Service Portal** | Unified identity portal for 20M+ accounts (`member.megaxus.com`), retiring legacy PHP servers, linking PC-to-mobile accounts, and blocking promo bot fraud | React 19, TypeScript, Go, Fiber, PostgreSQL, Redis, reCAPTCHA, Docker |
 | **Megaxus Migration Middleware** | Zero-downtime migration & live reconciliation platform safeguarding 20M+ accounts and 30M+ historical reward records with business approval gates | Go, Fiber, PostgreSQL, MySQL, Redis, Asynq, React 19, Docker |
 | **Megaxus & AyoDance Web Portals + Pro League** | Multi-game & esports portals protecting live sponsor visibility, game-launcher patch-day uptime, and developer-free cross-portal publishing | Next.js 16, TypeScript, Strapi 5, GSAP, PostgreSQL, Redis, MinIO/S3 |
