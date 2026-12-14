@@ -136,8 +136,7 @@ Fullstack Engineer and former Lead IT with **5+ years of experience** architecti
 ### AI-Augmented Engineering
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-![Kilo Code](https://img.shields.io/badge/Kilo_Code-18181B?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
@@ -147,8 +146,8 @@ Fullstack Engineer and former Lead IT with **5+ years of experience** architecti
 
 I treat AI not as an autocomplete or "vibe-coding" shortcut, but as a **governed engineering multiplier** bound by explicit architectural contracts, human decision gates, and deterministic safety hooks. This setup enabled me to design, test, and ship **8 production applications across 13+ repositories in ~4 months** while modernizing legacy systems serving **20M+ accounts** with zero business-logic regressions.
 
-### 1. Multi-Agent Toolchain
-- **Primary Harnesses**: **Claude Code**, **Google Antigravity**, **OpenAI Codex**, and **Kilo Code** — routing tasks across specialized models for multi-repo architecture discovery, full-stack contract execution, adversarial security auditing, and rapid UI/test iteration.
+### 1. Tool- & Model-Agnostic Architecture
+- **Workflow Over Vendor Lock-In**: Because my engineering standards, context contracts, and safety gates live inside the workspace itself, the workflow does not care which AI sits behind it. Whether running **Claude Code**, **Google Antigravity**, **OpenAI**, or any other AI coding tool, every agent plugs into the exact same rules, routing, and verification gates.
 
 ### 2. Single Source of Truth (SSOT) Context Architecture
 - **Zero Context Drift**: A dedicated architecture repository (`CLAUDE.md`, `AGENTS.md`, **21 ADRs**, and **220+ logged business/technical decisions**) cross-linked into every microservice/frontend repo so agents never guess stack conventions or duplicate rules.
